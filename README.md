@@ -43,7 +43,7 @@ Fitcheck: an AI wardrobe and virtual try-on app built with Next.js, Vercel Eve, 
 
 ## 📊 GitHub Stats and Dev Activity
 
-![GitHub Stats](https://ghstats.dev/api/card?username=grnt7)
+![GitHub Stats Card](https://ghstats.dev/api/card?grnt7=octocat&theme=midnight)
 
 
 ---
