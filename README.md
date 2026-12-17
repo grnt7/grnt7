@@ -43,7 +43,7 @@ Fitcheck: an AI wardrobe and virtual try-on app built with Next.js, Vercel Eve, 
 
 ## 📊 GitHub Stats and Dev Activity
 
-![David's GitHub stats](https://github-readme-stats.vercel.app/api?username=grnt7&show_icons=true&theme=radical)
+![GitHub Stats](https://ghstats.dev/api/card?username=grnt7)
 
 
 ---
@@ -57,7 +57,7 @@ Fitcheck: an AI wardrobe and virtual try-on app built with Next.js, Vercel Eve, 
   <a href="https://twitter.com/your-link">
     <img src="https://skillicons.dev/icons?i=twitter" height="28" />
   </a>
-  <a href="https://yourwebsite.com">
+  <a href="https://davidagrant.co.uk.com">
     <img src="https://skillicons.dev/icons?i=github" height="28" />
   </a>
 </p>
